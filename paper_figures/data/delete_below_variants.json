@@ -1,0 +1,3287 @@
+{
+  "scope": "Current Delete Below configurations grouped by instruction variant.",
+  "model_seven": [
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "ON",
+      "variant": "Including",
+      "seven": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "ON",
+      "variant": "Excluding",
+      "seven": [
+        17,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "OFF",
+      "variant": "Including",
+      "seven": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "OFF",
+      "variant": "Excluding",
+      "seven": [
+        18,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "ON",
+      "variant": "Including",
+      "seven": [
+        9,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "ON",
+      "variant": "Excluding",
+      "seven": [
+        15,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "OFF",
+      "variant": "Including",
+      "seven": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "OFF",
+      "variant": "Excluding",
+      "seven": [
+        15,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "ON",
+      "variant": "Including",
+      "seven": [
+        9,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "ON",
+      "variant": "Excluding",
+      "seven": [
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "OFF",
+      "variant": "Including",
+      "seven": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "OFF",
+      "variant": "Excluding",
+      "seven": [
+        17,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "ON",
+      "variant": "Including",
+      "seven": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "ON",
+      "variant": "Excluding",
+      "seven": [
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "OFF",
+      "variant": "Including",
+      "seven": [
+        7,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "OFF",
+      "variant": "Excluding",
+      "seven": [
+        19,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "ON",
+      "variant": "Including",
+      "seven": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "ON",
+      "variant": "Excluding",
+      "seven": [
+        19,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "OFF",
+      "variant": "Including",
+      "seven": [
+        6,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "OFF",
+      "variant": "Excluding",
+      "seven": [
+        18,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "records": [
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "OFF",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 2
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": false,
+      "bucket": 6
+    },
+    {
+      "model": "qwen3-vl-plus",
+      "view": "ON",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "ON",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 2
+    },
+    {
+      "model": "qwen3.5-plus",
+      "view": "OFF",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "ON",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.7-plus",
+      "view": "OFF",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "ON",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "qwen3.8-max",
+      "view": "OFF",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "ON",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 0,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 39 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 2,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 4,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 5,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 65 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 6,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 8,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 8 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 10,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 12,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 15,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 2
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 17,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 4 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 18,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 3 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 21,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 24,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 25,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 5 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 26,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 27,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 30,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 32,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 35,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 13 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 36,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 27 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 39,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 50 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 40,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 44 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 41,
+      "repeat": 0,
+      "variant": "Including",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 9 in the cif file. Including itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 43,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 22 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 44,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 2 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 45,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 7 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 46,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 6 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 47,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 1 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 1
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 48,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 52 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "view": "OFF",
+      "sample": 49,
+      "repeat": 0,
+      "variant": "Excluding",
+      "task_prompt": "Delete all atoms whose z coordinate is lower than the atom at index 12 in the cif file. Excluding itself and atoms with the same z coordinate. Here, z refers to the Cartesian coordinate of the input structure, and atoms whose z coordinates differ from the reference atom's by at most 0.1 angstrom are considered at the same height.",
+      "pass": true,
+      "bucket": 0
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "source": "current_results.md",
+  "source_sha256": "c34e5e7ff214ba9b523b95bd22a15c36153c5c19d3bd7787c5b7dd2024ef3207",
+  "variant_source": "delete_below_variants.json",
+  "variant_source_sha256": "7f1699e609ac398dfffead4176cf5ec49b1d82a53b834e278ed90cf17bbbe463",
+  "display_groups": [
+    "Delete Below (Including)",
+    "Delete Below (Excluding)",
+    "Delete Around",
+    "Insert Between",
+    "Move Towards",
+    "Rotate Around",
+    "Remove Molecule"
+  ],
+  "display_group_n_per_model_view": [
+    10,
+    20,
+    30,
+    30,
+    30,
+    30,
+    30
+  ],
+  "scope": "Current six-task results",
+  "pk_definition": "Cumulative accepted final outcomes by recorded first accepted stage",
+  "data": {
+    "rows": {
+      "ON": {
+        "delete below (including)": [
+          48,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delete below (excluding)": [
+          91,
+          7,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "delete around": [
+          103,
+          24,
+          13,
+          3,
+          0,
+          2,
+          5
+        ],
+        "insert between": [
+          91,
+          30,
+          6,
+          2,
+          4,
+          2,
+          15
+        ],
+        "move towards": [
+          123,
+          18,
+          4,
+          1,
+          1,
+          0,
+          3
+        ],
+        "rotate around": [
+          50,
+          16,
+          6,
+          10,
+          8,
+          2,
+          58
+        ],
+        "remove molecule": [
+          74,
+          34,
+          11,
+          5,
+          4,
+          2,
+          20
+        ]
+      },
+      "OFF": {
+        "delete below (including)": [
+          43,
+          6,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delete below (excluding)": [
+          87,
+          12,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delete around": [
+          93,
+          39,
+          13,
+          2,
+          0,
+          2,
+          1
+        ],
+        "insert between": [
+          98,
+          19,
+          13,
+          5,
+          0,
+          3,
+          12
+        ],
+        "move towards": [
+          125,
+          20,
+          4,
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate around": [
+          42,
+          24,
+          11,
+          4,
+          5,
+          3,
+          61
+        ],
+        "remove molecule": [
+          88,
+          28,
+          4,
+          6,
+          5,
+          2,
+          17
+        ]
+      }
+    },
+    "failure_types": {
+      "ON": {
+        "delete below (including)": [
+          0,
+          0,
+          0
+        ],
+        "delete below (excluding)": [
+          1,
+          0,
+          0
+        ],
+        "delete around": [
+          5,
+          0,
+          0
+        ],
+        "insert between": [
+          3,
+          12,
+          0
+        ],
+        "move towards": [
+          0,
+          2,
+          1
+        ],
+        "rotate around": [
+          0,
+          54,
+          4
+        ],
+        "remove molecule": [
+          20,
+          0,
+          0
+        ]
+      },
+      "OFF": {
+        "delete below (including)": [
+          0,
+          0,
+          0
+        ],
+        "delete below (excluding)": [
+          0,
+          0,
+          0
+        ],
+        "delete around": [
+          1,
+          0,
+          0
+        ],
+        "insert between": [
+          3,
+          9,
+          0
+        ],
+        "move towards": [
+          0,
+          0,
+          0
+        ],
+        "rotate around": [
+          1,
+          60,
+          0
+        ],
+        "remove molecule": [
+          17,
+          0,
+          0
+        ]
+      }
+    },
+    "denominators": {
+      "delete below (including)": 50,
+      "delete below (excluding)": 100,
+      "delete around": 150,
+      "insert between": 150,
+      "move towards": 150,
+      "rotate around": 150,
+      "remove molecule": 150
+    }
+  }
+}

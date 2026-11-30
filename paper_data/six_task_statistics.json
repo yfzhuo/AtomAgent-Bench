@@ -1,0 +1,1055 @@
+{
+  "models": [
+    "deepseek-v4-flash-0731",
+    "qwen3-vl-plus",
+    "qwen3.5-plus",
+    "qwen3.7-plus",
+    "qwen3.8-max"
+  ],
+  "actions": [
+    "delete_around_atom_action",
+    "insert_between_atoms_action",
+    "move_towards_atom_action",
+    "rotate_around_atom_action",
+    "RemoveMoleculeAction",
+    "delete_below_atom_action"
+  ],
+  "total": {
+    "n": 1800,
+    "initial_success": 1156,
+    "repair_success": 451,
+    "final_pass": 1607,
+    "final_fail": 193,
+    "seven": [
+      1156,
+      279,
+      88,
+      39,
+      27,
+      18,
+      193
+    ]
+  },
+  "groups": [
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "OFF",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        20,
+        7,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "OFF",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        15,
+        11,
+        3,
+        0,
+        0,
+        1,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "OFF",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        24,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "OFF",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        16,
+        6,
+        5,
+        1,
+        0,
+        0,
+        2
+      ],
+      "final_pass": 28,
+      "final_fail": 2
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "OFF",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        24,
+        4,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "OFF",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        12,
+        7,
+        0,
+        3,
+        0,
+        0,
+        8
+      ],
+      "final_pass": 22,
+      "final_fail": 8
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "ON",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        13,
+        7,
+        4,
+        1,
+        0,
+        1,
+        4
+      ],
+      "final_pass": 26,
+      "final_fail": 4
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "ON",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        24,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "ON",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        29,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "ON",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        19,
+        6,
+        3,
+        0,
+        1,
+        1,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "ON",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        26,
+        3,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "DeepSeek-V4-Flash",
+      "view": "ON",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        12,
+        5,
+        4,
+        3,
+        3,
+        0,
+        3
+      ],
+      "final_pass": 27,
+      "final_fail": 3
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "OFF",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        13,
+        2,
+        0,
+        1,
+        1,
+        0,
+        13
+      ],
+      "final_pass": 17,
+      "final_fail": 13
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "OFF",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        11,
+        10,
+        6,
+        1,
+        0,
+        1,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "OFF",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        28,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "OFF",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        19,
+        6,
+        3,
+        0,
+        0,
+        0,
+        2
+      ],
+      "final_pass": 28,
+      "final_fail": 2
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "OFF",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        25,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "OFF",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        6,
+        2,
+        2,
+        0,
+        0,
+        0,
+        20
+      ],
+      "final_pass": 10,
+      "final_fail": 20
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "ON",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        13,
+        2,
+        0,
+        0,
+        2,
+        0,
+        13
+      ],
+      "final_pass": 17,
+      "final_fail": 13
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "ON",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        18,
+        4,
+        4,
+        0,
+        0,
+        1,
+        3
+      ],
+      "final_pass": 27,
+      "final_fail": 3
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "ON",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        27,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "ON",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        12,
+        9,
+        1,
+        0,
+        0,
+        0,
+        8
+      ],
+      "final_pass": 22,
+      "final_fail": 8
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "ON",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        25,
+        3,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3-VL-Plus",
+      "view": "ON",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        6,
+        2,
+        0,
+        2,
+        0,
+        0,
+        20
+      ],
+      "final_pass": 10,
+      "final_fail": 20
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "OFF",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        17,
+        5,
+        3,
+        2,
+        2,
+        0,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "OFF",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        22,
+        4,
+        3,
+        1,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "OFF",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        25,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "OFF",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        24,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4
+      ],
+      "final_pass": 26,
+      "final_fail": 4
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "OFF",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        27,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "OFF",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        11,
+        3,
+        2,
+        0,
+        2,
+        1,
+        11
+      ],
+      "final_pass": 19,
+      "final_fail": 11
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "ON",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        16,
+        4,
+        3,
+        1,
+        2,
+        1,
+        3
+      ],
+      "final_pass": 27,
+      "final_fail": 3
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "ON",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        16,
+        6,
+        4,
+        3,
+        0,
+        0,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "ON",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        24,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "ON",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        20,
+        4,
+        1,
+        0,
+        1,
+        0,
+        4
+      ],
+      "final_pass": 26,
+      "final_fail": 4
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "ON",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        23,
+        2,
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3.5-Plus",
+      "view": "ON",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        12,
+        0,
+        0,
+        1,
+        3,
+        2,
+        12
+      ],
+      "final_pass": 18,
+      "final_fail": 12
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "OFF",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        18,
+        9,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "OFF",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        22,
+        7,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "OFF",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        27,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "OFF",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        23,
+        2,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "OFF",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "OFF",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        9,
+        3,
+        4,
+        1,
+        1,
+        1,
+        11
+      ],
+      "final_pass": 19,
+      "final_fail": 11
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "ON",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        14,
+        12,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "ON",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        19,
+        5,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "ON",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        29,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "ON",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        24,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "ON",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        24,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.7-Plus",
+      "view": "ON",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        9,
+        6,
+        0,
+        2,
+        1,
+        0,
+        12
+      ],
+      "final_pass": 18,
+      "final_fail": 12
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "OFF",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        20,
+        5,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "final_pass": 29,
+      "final_fail": 1
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "OFF",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        23,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "OFF",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        26,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "OFF",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        16,
+        5,
+        4,
+        1,
+        0,
+        1,
+        3
+      ],
+      "final_pass": 27,
+      "final_fail": 3
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "OFF",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        19,
+        9,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "OFF",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        4,
+        9,
+        3,
+        0,
+        2,
+        1,
+        11
+      ],
+      "final_pass": 19,
+      "final_fail": 11
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "ON",
+      "action": "RemoveMoleculeAction",
+      "n": 30,
+      "seven": [
+        18,
+        9,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "ON",
+      "action": "delete_around_atom_action",
+      "n": 30,
+      "seven": [
+        26,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "ON",
+      "action": "delete_below_atom_action",
+      "n": 30,
+      "seven": [
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "ON",
+      "action": "insert_between_atoms_action",
+      "n": 30,
+      "seven": [
+        16,
+        6,
+        1,
+        2,
+        1,
+        1,
+        3
+      ],
+      "final_pass": 27,
+      "final_fail": 3
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "ON",
+      "action": "move_towards_atom_action",
+      "n": 30,
+      "seven": [
+        25,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_pass": 30,
+      "final_fail": 0
+    },
+    {
+      "model": "Qwen3.8-Max",
+      "view": "ON",
+      "action": "rotate_around_atom_action",
+      "n": 30,
+      "seven": [
+        11,
+        3,
+        2,
+        2,
+        1,
+        0,
+        11
+      ],
+      "final_pass": 19,
+      "final_fail": 11
+    }
+  ]
+}

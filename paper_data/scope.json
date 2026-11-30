@@ -1,0 +1,75 @@
+{
+  "configurations": 1800,
+  "task_instances": 180,
+  "models": [
+    "deepseek-v4-flash-0731",
+    "qwen3-vl-plus",
+    "qwen3.5-plus",
+    "qwen3.7-plus",
+    "qwen3.8-max"
+  ],
+  "views": [
+    "ON",
+    "OFF"
+  ],
+  "actions": [
+    "delete_around_atom_action",
+    "insert_between_atoms_action",
+    "move_towards_atom_action",
+    "rotate_around_atom_action",
+    "RemoveMoleculeAction",
+    "delete_below_atom_action"
+  ],
+  "samples": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    17,
+    18,
+    21,
+    24,
+    25,
+    26,
+    27,
+    30,
+    32,
+    35,
+    36,
+    39,
+    40,
+    41,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "candidate_logs": 1809,
+  "multi_candidate_configurations": 5,
+  "final_pass": 1607,
+  "final_fail": 193,
+  "visual_observations": 3279,
+  "total_seven": [
+    1156,
+    279,
+    88,
+    39,
+    27,
+    18,
+    193
+  ],
+  "runtime_note": "50 stable index slots per task; only the listed 30 are evaluated.",
+  "height_tolerance_A": 0.1,
+  "delete_below_variants_per_model_view": {
+    "Including": 10,
+    "Excluding": 20
+  }
+}

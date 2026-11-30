@@ -1,0 +1,91 @@
+{
+  "configuration_count": 1800,
+  "source_logs_checked": 1809,
+  "successes": 1607,
+  "failures_excluded_from_metric_means": 193,
+  "summary": [
+    {
+      "label": "Delete Below",
+      "n_success": 299,
+      "mean_rmsd_normalized": 1.3810835236160396e-07,
+      "mean_max_displacement_normalized": 1.790583855670456e-07,
+      "exact_count": 10,
+      "exact_percent": 3.3444816053511706
+    },
+    {
+      "label": "Delete Below (Including)",
+      "n_success": 100,
+      "mean_rmsd_normalized": 1.77635046823739e-07,
+      "mean_max_displacement_normalized": 1.7807418404168672e-07,
+      "exact_count": 0,
+      "exact_percent": 0.0
+    },
+    {
+      "label": "Delete Below (Excluding)",
+      "n_success": 199,
+      "mean_rmsd_normalized": 1.1824569182786774e-07,
+      "mean_max_displacement_normalized": 1.795529591978792e-07,
+      "exact_count": 10,
+      "exact_percent": 5.025125628140704
+    },
+    {
+      "label": "Delete Around",
+      "n_success": 294,
+      "mean_rmsd_normalized": 1.283829890297245e-07,
+      "mean_max_displacement_normalized": 1.919383375486378e-07,
+      "exact_count": 10,
+      "exact_percent": 3.4013605442176873
+    },
+    {
+      "label": "Insert Between",
+      "n_success": 273,
+      "mean_rmsd_normalized": 0.00978887365415159,
+      "mean_max_displacement_normalized": 0.04421842173293988,
+      "exact_count": 0,
+      "exact_percent": 0.0
+    },
+    {
+      "label": "Move Towards",
+      "n_success": 297,
+      "mean_rmsd_normalized": 0.005371064141608492,
+      "mean_max_displacement_normalized": 0.020373072958493874,
+      "exact_count": 8,
+      "exact_percent": 2.6936026936026933
+    },
+    {
+      "label": "Rotate Around",
+      "n_success": 181,
+      "mean_rmsd_normalized": 0.0340154302530647,
+      "mean_max_displacement_normalized": 0.09763532963473388,
+      "exact_count": 9,
+      "exact_percent": 4.972375690607735
+    },
+    {
+      "label": "Remove Molecule",
+      "n_success": 263,
+      "mean_rmsd_normalized": 2.1565722848486084e-09,
+      "mean_max_displacement_normalized": 3.445938563556151e-09,
+      "exact_count": 0,
+      "exact_percent": 0.0
+    },
+    {
+      "label": "Five atomic-edit tasks",
+      "n_success": 1344,
+      "mean_rmsd_normalized": 0.007756280113424068,
+      "mean_max_displacement_normalized": 0.026632839608616538,
+      "exact_count": 37,
+      "exact_percent": 2.7529761904761902
+    },
+    {
+      "label": "All six tasks",
+      "n_success": 1607,
+      "mean_rmsd_normalized": 0.00648689548202891,
+      "mean_max_displacement_normalized": 0.022274136490518025,
+      "exact_count": 37,
+      "exact_percent": 2.3024268823895455
+    }
+  ],
+  "metric_definition": "Dimensionless StructureMatcher post-alignment RMSD and maximum displacement normalized by per-atom free length.",
+  "exact_definition": "Both unrounded matcher displacements strictly zero.",
+  "aggregation": "Arithmetic mean over successful configurations; failures excluded, never zero-filled."
+}
